@@ -600,6 +600,20 @@ body {
     gap: 24px;
 }
 
+/* List view: one card per row, icon/title on the left, details on the right */
+.institutions-grid.list-view {
+    grid-template-columns: 1fr;
+}
+.institutions-grid.list-view .institution-card {
+    display: grid;
+    grid-template-columns: minmax(240px, 1fr) 2fr;
+    column-gap: 24px;
+    align-items: start;
+}
+.institutions-grid.list-view .card-header { grid-row: span 2; margin-bottom: 0; }
+.institutions-grid.list-view .card-meta { border-top: none; padding-top: 0; }
+.institutions-grid.list-view .institution-card:hover { transform: translateY(-3px); }
+
 .institution-card {
     background: var(--bg-card);
     border-radius: var(--radius-lg);
@@ -1104,6 +1118,8 @@ body {
     
     .home-content h1 { font-size: 32px; }
     .institutions-grid { grid-template-columns: 1fr; }
+    .institutions-grid.list-view .institution-card { display: block; }
+    .institutions-grid.list-view .card-header { margin-bottom: 14px; }
     .features-grid { grid-template-columns: 1fr 1fr; }
     .footer-grid { grid-template-columns: 1fr; gap: 30px; }
     .cta-content h2 { font-size: 28px; }
