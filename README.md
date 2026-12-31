@@ -29,6 +29,7 @@ Plain **HTML, CSS and JavaScript**. No build step, no frameworks, no dependencie
 
 - 🔍 **Live search** by institution name or description: results update while you type.
 - 🏫 **Filters** by type (school, training center, university) and by city (Tashkent, Samarkand, Bukhara, Andijan, Namangan, Karshi).
+- 🧱 **Grid or list view** for the institution cards.
 - ⭐ **Rating cards** with stars, review count, founding year, student count and graduation rate.
 - 🪟 **Details modal** with address, phone, website and key numbers. Closes with ✕, a click outside or `Esc`.
 - ➕ **Load More** button that shows six more institutions at a time.
@@ -61,6 +62,10 @@ Plain **HTML, CSS and JavaScript**. No build step, no frameworks, no dependencie
 | Grid | Dark mode |
 | :---: | :---: |
 | ![Institutions](./screenshots/institutions.png) | ![Institutions, dark mode](./screenshots/institutions-dark.png) |
+
+**List view**
+
+![List view](./screenshots/list-view.png)
 
 | After "Load More" | Details modal |
 | :---: | :---: |

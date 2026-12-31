@@ -470,7 +470,7 @@
                     current = target;
                     clearInterval(interval);
                 }
-                el.textContent = Math.round(current).toLocaleString();
+                el.textContent = Math.round(current).toLocaleString() + (el.dataset.suffix || '');
             }, duration / steps);
         });
     }
@@ -493,6 +493,7 @@
             }
             
             navLinks.classList.remove('open');
+            menuToggle.setAttribute('aria-expanded', 'false');
         });
     });
 
@@ -500,7 +501,8 @@
     //  EVENT LISTENERS
     // =============================================
     menuToggle.addEventListener('click', () => {
-        navLinks.classList.toggle('open');
+        const open = navLinks.classList.toggle('open');
+        menuToggle.setAttribute('aria-expanded', String(open));
     });
 
     searchForm.addEventListener('submit', filterInstitutions);
@@ -525,6 +527,7 @@
         btn.addEventListener('click', function() {
             document.querySelectorAll('.toggle-btn').forEach(b => b.classList.remove('active'));
             this.classList.add('active');
+            grid.classList.toggle('list-view', this.dataset.view === 'list');
         });
     });
 
